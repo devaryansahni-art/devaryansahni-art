@@ -55,7 +55,7 @@ class Aryan:
 
 **Data Science & ML**
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas&theme=dark" alt="ml"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas,opencv&theme=dark" alt="ml"/>
 
 **Databases & Backend**
 
@@ -78,88 +78,10 @@ class Aryan:
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📄 ATS-Friendly Resume Builder
-A full-stack CV generator with live preview and recruiter-friendly exports.
-
-- 4 customizable templates, real-time preview
-- Pixel-perfect **vector A4 PDF** export via custom print CSS
-- **JWT + bcrypt** (10 salt rounds) auth, plus guest-demo mode
-- Dual storage: **Prisma/SQLite** + offline **LocalStorage** with auto cloud sync
-- JSON import/export for backup and cross-device migration
-
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[**🔗 View Repository**](https://github.com/YOUR_USERNAME/YOUR_RESUME_BUILDER_REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚗 Car Park Traffic & Occupancy Analysis
-Time-series analytics to understand parking demand across a city.
-
-- Cleaned and unified **1.2M+ records** from **9 car parks**, with disk-caching that cut load times by **65%**
-- Traffic-flow algorithm with 10-minute gap masking (**92% accuracy**)
-- Rolling **7-day / 30-day minimum baselines** to separate long-term parkers from short-term retail use
-- **Haversine** distance mapping across 15+ GPS locations vs. occupancy
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Time Series](https://img.shields.io/badge/Time--Series-58A6FF?style=flat-square)
-
-[**🔗 View Repository**](https://github.com/YOUR_USERNAME/YOUR_CAR_PARK_REPO)
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Experience
-
-| Role | Company | Period | Highlights |
-|---|---|---|---|
-| **Product Operations** | DotPe, New Delhi | Sep 2024 – Nov 2025 | 📈 **+15%** feature usage via SQL/Python adoption & retention analysis<br>⏱️ Saved **8 hrs/week** with automated Tableau & Power BI reporting<br>😊 **−20%** user complaints by surfacing UX friction from NPS and support tickets<br>⚡ **−30%** issue resolution time with Jira & Confluence workflows |
-| **RPA Intern** | BusyBots, New Delhi | Jun 2024 – Sep 2024 | 🤖 **−40%** manual processing using Power Apps & Dataverse<br>🔐 Role-based data access for multiple user personas |
-
----
-
 ## 🎓 Education
 
 - **M.Sc. Artificial Intelligence for Industrial Applications**, Ostbayerische Technische Hochschule Amberg-Weiden (Mar 2026 – Sep 2028)
 - **Bachelor of Computer Application**, Bharati Vidyapeeth University, Delhi (Sep 2021 – Jul 2024)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" alt="summary"/>
-
-</div>
-
-<details>
-<summary><b>📈 Contribution graph</b></summary>
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
-
-</details>
 
 ---
 
